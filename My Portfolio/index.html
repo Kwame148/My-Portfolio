@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nana Kwame | Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ======== Global Styles ======== */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: radial-gradient(circle at top, #0d0d0d, #000);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ======== Navbar ======== */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 10%;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      transition: background 0.3s ease;
+    }
+
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: #00f6ff;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links li a {
+      color: #eee;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a.active {
+      color: #00f6ff;
+    }
+
+    /* ======== Hero Section ======== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 10%;
+      background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(25, 25, 25, 0.9));
+    }
+
+    .hero-text h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      line-height: 1.7;
+      color: #ccc;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    .btn,
+    .btn-outline {
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .btn {
+      background: linear-gradient(90deg, #00f6ff, #008cff);
+      color: #000;
+      border: none;
+      box-shadow: 0 0 20px rgba(0, 246, 255, 0.4);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 30px rgba(0, 246, 255, 0.6);
+    }
+
+    .btn-outline {
+      border: 2px solid #00f6ff;
+      color: #00f6ff;
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: #00f6ff;
+      color: #000;
+    }
+
+    /* ======== Projects Section ======== */
+    .projects-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      padding: 100px 10%;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      box-shadow: 0 0 20px rgba(0, 246, 255, 0.1);
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 40px rgba(0, 246, 255, 0.3);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project-info {
+      padding: 25px;
+    }
+
+    .project-info h2 {
+      color: #00f6ff;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .project-info p {
+      color: #bbb;
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    /* ======== Footer ======== */
+    .footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0, 0, 0, 0.7);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #999;
+      font-size: 0.9rem;
+    }
+
+    /* ======== Animations ======== */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Nana<span style="color:#00f6ff;">Kwame</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Building the Future with Code</h1>
+      <p>
+        Hi, I’m <strong style="color:#00f6ff;">Nana Kwame</strong>, a Software Engineer dedicated to developing  
+        intelligent, dynamic, and beautifully designed web experiences that make a lasting impact.
+      </p>
+      <a href="project.html" class="btn">Explore My Work</a>
+      <a href="contact.html" class="btn-outline" style="margin-left:15px;">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- Projects Preview -->
+  <section class="projects-section">
+    <div class="project-card">
+      <img src="images/project1.jpg" alt="AI Dashboard" />
+      <div class="project-info">
+        <h2>AI Insight Dashboard</h2>
+        <p>Next-gen analytics powered by intelligent machine learning models for smart business insights.</p>
+        <a href="project.html" class="btn">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/project2.jpg" alt="CodeFlow Platform" />
+      <div class="project-info">
+        <h2>CodeFlow Collaboration Hub</h2>
+        <p>A cutting-edge developer community platform for sharing code, projects, and live debugging.</p>
+        <a href="project.html" class="btn">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/project3.jpg" alt="Portfolio AI Site" />
+      <div class="project-info">
+        <h2>Visionary AI Portfolio</h2>
+        <p>Personal branding redefined — sleek animations, glowing UI, and interactive features built in 2025 style.</p>
+        <a href="project.html" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Nana Kwame | Crafted with passion, precision, and code 💻✨</p>
+  </footer>
+</body>
+</html>

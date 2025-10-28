@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Nana Kwame</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 10%;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(15px);
+      position: fixed;
+      width: 100%;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #00f6ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover, nav ul li a.active {
+      color: #00f6ff;
+    }
+
+    section {
+      padding: 120px 10% 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #00f6ff;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #aaa;
+      max-width: 600px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 40px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .contact-form, .contact-info {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0, 246, 255, 0.1);
+      backdrop-filter: blur(10px);
+      transition: 0.4s;
+    }
+
+    .contact-form:hover, .contact-info:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 40px rgba(0, 246, 255, 0.25);
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0 20px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 1rem;
+      resize: none;
+      outline: none;
+      transition: background 0.3s;
+    }
+
+    .contact-form input:focus, 
+    .contact-form textarea:focus {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .contact-form button {
+      width: 100%;
+      background: linear-gradient(90deg, #00f6ff, #007bff);
+      border: none;
+      padding: 15px;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .contact-form button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 20px rgba(0, 246, 255, 0.4);
+    }
+
+    .contact-info h2 {
+      color: #00f6ff;
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      text-align: left;
+      color: #ccc;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .social-links {
+      margin-top: 25px;
+    }
+
+    .social-links a {
+      display: inline-block;
+      margin-right: 15px;
+      color: #00f6ff;
+      font-size: 1.5rem;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-links a:hover {
+      transform: scale(1.2);
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #999;
+      font-size: 0.9rem;
+      background: rgba(0, 0, 0, 0.8);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(40px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    section {
+      animation: fadeInUp 1.5s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Nana<span style="color:#fff;">Kwame</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <h1>Get in Touch</h1>
+    <p>Have a question, idea, or project in mind? I’d love to hear from you. Fill out the form below or reach me directly.</p>
+
+    <div class="contact-container">
+
+      <!-- ✅ Working Contact Form -->
+      <div class="contact-form">
+        <form action="https://formspree.io/f/yourFormID" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="_replyto" placeholder="Your Email" required>
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p><i class="bi bi-envelope-fill"></i> &nbsp; Email: <a href="mailto:okyerenanakwame2@gmail.com" style="color:#00f6ff;">okyerenanakwame2@gmail.com</a></p>
+        <p><i class="bi bi-telephone-fill"></i> &nbsp; Phone: +233 54 031 7488</p>
+        <p><i class="bi bi-geo-alt-fill"></i> &nbsp; Location: Accra, Ghana</p>
+
+        <div class="social-links">
+                    <a href="https://instagram.com/ricejerryme" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="mailto:okyerenanakwamedenkyira@gmail.com" target="_blank"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nana Kwame | Designed with ❤️ and Code</p>
+  </footer>
+
+</body>
+</html>
